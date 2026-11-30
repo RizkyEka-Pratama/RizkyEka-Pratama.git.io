@@ -1,46 +1,72 @@
+
 <!doctype html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>LinkTree</title>
+
     <!-- Google Fonts: Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
-    rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet"
     />
+
     <!-- Font Awesome untuk Icon -->
     <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
+
     <!-- CSS Lokal -->
     <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
+
     <main class="container">
-        <!-- tombol Aksi Atas -->
-        <div class="top-action">
+
+        <!-- Tombol Aksi Atas -->
+        <div class="top-actions">
+
             <button id="theme-toggle" class="icon-btn" title="Ganti Tema">
                 <i class="fa-solid fa-moon"></i>
             </button>
+
             <button id="share-btn" class="icon-btn" title="Salin Link">
                 <i class="fa-solid fa-share-nodes"></i>
             </button>
+
         </div>
 
-        <!-- WADAH KOSONG: Diisi otomatis JavaScript -->
+        <!-- Profil: Diisi otomatis JavaScript -->
         <header class="profile" id="profile-container"></header>
+
+        <!-- Daftar Link: Diisi otomatis JavaScript -->
         <section class="links" id="links-container"></section>
 
+        <!-- Footer -->
         <footer class="footer">
-            <p>Dibuat pada Miniclass Web Dev &copy: <span id="year"></span></p>
+            <p>
+                Dibuat pada Miniclass Web Dev &copy;
+                <span id="year"></span>
+            </p>
         </footer>
+
     </main>
 
-    <div id="toast" class="toast">Link berhasil disalin!</div>
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        Link berhasil disalin!
+    </div>
+
+    <!-- JavaScript Lokal -->
     <script src="script.js"></script>
+
 </body>
 </html>
