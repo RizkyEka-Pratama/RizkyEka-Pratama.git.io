@@ -1,7 +1,8 @@
+
 :root {
     --bg-color: #f4f6f9;
     --card-bg: #ffffff;
-    --text-primary: #1e293b:
+    --text-primary: #1e293b;
     --text-secondary: #64748b;
     --border-color: #e2e8f0;
     --accent-color: #2563eb;
@@ -10,10 +11,10 @@
 }
 
 /* Saat body punya class 'dark-mode', nilai variabel berubah */
-body.dark-mode{
+body.dark-mode {
     --bg-color: #0f172a;
     --card-bg: #1e293b;
-    --text-primary: #f8fafc:
+    --text-primary: #f8fafc;
     --text-secondary: #94a3b8;
     --border-color: #334155;
     --accent-color: #3b82f6;
@@ -37,7 +38,7 @@ body {
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.container{
+.container {
     width: 100%;
     max-width: 480px;
     display: flex;
@@ -53,7 +54,7 @@ body {
     margin-bottom: 1rem;
 }
 
-.icon-btn{
+.icon-btn {
     background-color: var(--card-bg);
     color: var(--text-primary);
     border: 1px solid var(--border-color);
@@ -68,19 +69,35 @@ body {
     transition: transform 0.2s ease;
 }
 
-.icon-btn:hover {transform: scale(1.08);}
+.icon-btn:hover {
+    transform: scale(1.08);
+}
 
-.profile {text-align: center; margin-bottom: 2rem;}
+.profile {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
 .image {
-    width: 96px; height: 96px;
+    width: 96px;
+    height: 96px;
     border-radius: 50%;
     object-fit: cover;
     border: 3px solid var(--accent-color);
     margin-bottom: 1rem;
 }
-.name { font-size: 1.35rem; font-weight: 700; margin-bottom: 0.4rem;}
-.bio { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5;}
 
+.name {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.bio {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
 
 .links {
     width: 100%;
