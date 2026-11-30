@@ -86,9 +86,19 @@ themeToggleBtn.addEventListener('click', () => {
 const shareBtn = document.getElementById('share-btn');
 const toast = document.getElementById('toast');
 
-shareBtn.addEventListener('click', () => {
-    navigator.clipboard.writeText(window.location.href).then(() => {
+
+shareBtn.addEventListener('click', async () => {
+    try {
+        await navigator.clipboard.writeText(window.location.href);
+
         toast.classList.add('show');
-        setTimeout(() => toast.classList.remove('show'), 2500)
-    });
+
+        setTimeout(() => {
+            toast.classList.remove('show');
+        }, 2500);
+
+    } catch (error) {
+        console.error('Gagal menyalin link:', error);
+        alert('Gagal menyalin link!');
+    }
 });
